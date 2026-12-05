@@ -65,7 +65,9 @@ def sticker_img(lines, bg, fg):
     d.text(((w + 12 - (bw[2] - bw[0])) / 2 - bw[0], 30 - bw[1]), big, font=f_st_big, fill=fg)
     d.text(((w + 12 - (sw[2] - sw[0])) / 2 - sw[0], 30 + (bw[3] - bw[1]) + 30 - sw[1]), small, font=f_st, fill=fg)
     return im
-ST_IMGS = [sticker_img(s[2], s[3], s[4]) for s in STICKERS]
+def fit(im, maxw=W - 70):
+    return im if im.width <= maxw else im.resize((maxw, int(im.height * maxw / im.width)), Image.LANCZOS)
+ST_IMGS = [fit(sticker_img(s[2], s[3], s[4])) for s in STICKERS]
 
 def overshoot(x):  # pop-in scale 0 -> 1.15 -> 1
     if x <= 0: return 0.0
