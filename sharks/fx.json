@@ -1,0 +1,8 @@
+{"stickers": [
+ {"seg": 1, "start": "1:party", "lines": ["NO SHARKS", "party time"], "bg": [230, 70, 160], "angle": -4},
+ {"seg": 2, "start": "2:explode", "end": "2:eating", "lines": ["POPULATION BOOM", "more hunters every day"], "bg": [255, 140, 30], "angle": 3},
+ {"seg": 2, "start": "2:eating", "lines": ["GRAZERS EATEN", "the seaweed cleaners"], "bg": [230, 60, 50], "angle": -3},
+ {"seg": 3, "start": "3:smothers", "lines": ["SEAWEED TAKEOVER", "the coral can't breathe"], "bg": [80, 150, 40], "angle": 3},
+ {"seg": 4, "start": "4:million", "lines": ["400+ MILLION YEARS", "older than trees"], "bg": [40, 140, 230], "angle": -3}
+],
+ "pops": [{"at": "0:disappeared", "n": 1}]}

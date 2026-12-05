@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:venomous", "lines": ["VENOMOUS", "spines everywhere"], "bg": [230, 60, 50], "angle": -4},
+ {"seg": 2, "start": "2:stomach", "lines": ["STOMACH OUT", "it eats from the outside"], "bg": [140, 190, 40], "angle": 3},
+ {"seg": 3, "start": "3:white", "lines": ["DEAD", "just a white skeleton"], "bg": [90, 90, 100], "angle": -3},
+ {"seg": 4, "start": "4:ten", "end": "4:outbreak", "lines": ["10 m²", "of coral eaten per year"], "bg": [255, 140, 30], "angle": 3},
+ {"seg": 4, "start": "4:outbreak", "lines": ["THOUSANDS", "of starfish in an outbreak"], "bg": [230, 60, 50], "angle": -3}
+]}

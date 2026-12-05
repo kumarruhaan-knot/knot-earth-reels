@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:animals", "lines": ["CORAL = ANIMALS", "thousands of tiny polyps"], "bg": [40, 190, 120], "angle": -3},
+ {"seg": 2, "start": "2:stinging", "lines": ["STINGING CELLS", "on every tentacle"], "bg": [230, 70, 160], "angle": 3},
+ {"seg": 3, "start": "3:millisecond", "lines": ["< 1 ms", "one of nature's fastest moves"], "bg": [255, 140, 30], "angle": -3},
+ {"seg": 4, "start": "4:plankton", "lines": ["YOU = PLANKTON", "dinner is served"], "bg": [230, 60, 50], "angle": 3}
+],
+ "pops": [{"at": "0:shrank", "n": 6}]}
