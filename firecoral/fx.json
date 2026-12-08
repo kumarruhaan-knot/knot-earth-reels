@@ -1,0 +1,75 @@
+{
+ "stickers": [
+  {
+   "seg": 1,
+   "start": "1:twist",
+   "end": "1:related",
+   "lines": [
+    "NOT A CORAL",
+    "plot twist"
+   ],
+   "bg": [
+    230,
+    60,
+    50
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 1,
+   "start": "1:related",
+   "lines": [
+    "JELLYFISH COUSIN",
+    "same stinging family"
+   ],
+   "bg": [
+    120,
+    70,
+    220
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 2,
+   "start": "2:stinging",
+   "lines": [
+    "STINGING CELLS",
+    "fire on contact"
+   ],
+   "bg": [
+    255,
+    140,
+    30
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 3,
+   "start": "3:days",
+   "lines": [
+    "DAYS OF ITCHING",
+    "burning rash"
+   ],
+   "bg": [
+    200,
+    40,
+    90
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 4,
+   "start": "4:look",
+   "lines": [
+    "LOOK, DON'T TOUCH",
+    "for you AND the reef"
+   ],
+   "bg": [
+    40,
+    190,
+    120
+   ],
+   "angle": -3
+  }
+ ]
+}

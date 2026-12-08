@@ -348,3 +348,36 @@ def germ(col="#7ee04a"):
         parts.append(sph((0.08 * s, -0.21, 0.07), (0.07,) * 3, M(WHITE, 0.2), 10, 6))
         parts.append(sph((0.08 * s, -0.26, 0.07), (0.035,) * 3, M(BLACK, 0.1), 8, 6))
     return group(parts, (0, 0, 0))
+
+# ---------------------------------------------------------------- batch 2 helpers
+def sand_h(x, y):
+    v = Vector((x, y, 0))
+    return 0.25 * noise.noise(Vector((x * 0.15, y * 0.15, 0))) + 0.05 * noise.noise(v * 0.9)
+
+def reef_set(n_fish=6, spots=None, cy=3.5):
+    """Daylight reef backdrop used by the 'what if it got you' reels."""
+    world_grad("#06304f", "#33c4e0", 0.9); sun((0.35, 0.15, 0.4), 3.2, "#f3fbff", 15); sand()
+    spots = spots or [(-3.4, 2.5), (3.2, 3.0), (-1.8, 5.0), (2.0, 5.5), (4.5, 1.0), (-4.5, 0.5)]
+    for i, (x, y) in enumerate(spots):
+        g, _ = CORALS[i % 6]((0, 0, 0), random.choice(CORAL_COLS)); g.location = (x, y, sand_h(x, y) - 0.05)
+        g.rotation_euler.z = random.uniform(0, 6.28)
+    return reef_fish(n_fish, cy=cy)
+
+def arm(skin="#c98b5e", sleeve=None, length=1.6):
+    """Forearm + hand pointing along +X from the origin (the shoulder end). Returns (root, hand, fingers)."""
+    sk = M(skin, 0.55)
+    parts = [cyl((length / 2, 0, 0), 0.11, length, M(sleeve, 0.6) if sleeve else sk, rot=(0, math.pi / 2, 0), verts=16)]
+    hand = sph((length + 0.12, 0, 0), (0.2, 0.15, 0.07), sk, 20, 10); parts.append(hand)
+    fingers = []
+    for i in range(4):
+        y = -0.11 + i * 0.075
+        fg = cyl((length + 0.42, y, 0), 0.032, 0.26, sk, rot=(0, math.pi / 2, 0), verts=8); parts.append(fg); fingers.append(fg)
+    parts.append(cyl((length + 0.22, 0.17, 0), 0.035, 0.2, sk, rot=(0, math.pi / 2, 0.8), verts=8))
+    return group(parts, (0, 0, 0)), hand, fingers
+
+def flash(loc, col="#ffffff", size=0.6):
+    o = sph(loc, (size,) * 3, M(col, 0.1, emit=12.0), 16, 8); o.scale = (0, 0, 0); return o
+def flash_at(o, f, f0, size, dur=6):
+    d = f - f0
+    s = size * (1 - d / dur) * min(1, d / 1.5 + 0.3) if 0 <= d < dur else 0.0
+    o.scale = (s, s, s)

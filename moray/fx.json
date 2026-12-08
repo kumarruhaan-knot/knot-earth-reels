@@ -1,0 +1,75 @@
+{
+ "stickers": [
+  {
+   "seg": 1,
+   "start": "1:hunting",
+   "end": "1:cornered",
+   "lines": [
+    "NOT HUNTING YOU",
+    "you're not food"
+   ],
+   "bg": [
+    40,
+    190,
+    120
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 1,
+   "start": "1:cornered",
+   "lines": [
+    "ONLY IF CORNERED",
+    "or fingers look like food"
+   ],
+   "bg": [
+    255,
+    140,
+    30
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 2,
+   "start": "2:second",
+   "lines": [
+    "2ND SET OF JAWS",
+    "hidden in its throat"
+   ],
+   "bg": [
+    230,
+    60,
+    50
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 3,
+   "start": "3:alien",
+   "lines": [
+    "REAL-LIFE ALIEN",
+    "jaws inside jaws"
+   ],
+   "bg": [
+    120,
+    70,
+    220
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 4,
+   "start": "4:breathing",
+   "lines": [
+    "JUST BREATHING",
+    "not a threat"
+   ],
+   "bg": [
+    40,
+    140,
+    230
+   ],
+   "angle": -3
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "stickers": [
+  {
+   "seg": 1,
+   "start": "1:green",
+   "lines": [
+    "NEON CORAL",
+    "real, not a filter"
+   ],
+   "bg": [
+    40,
+    210,
+    120
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 2,
+   "start": "2:fluorescence",
+   "lines": [
+    "FLUORESCENCE",
+    "blue light in, colour out"
+   ],
+   "bg": [
+    40,
+    120,
+    255
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 3,
+   "start": "3:sunscreen",
+   "lines": [
+    "CORAL SUNSCREEN",
+    "protecting its algae"
+   ],
+   "bg": [
+    255,
+    140,
+    30
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 4,
+   "start": "4:brighter",
+   "lines": [
+    "GLOWING BRIGHTER",
+    "fighting to survive"
+   ],
+   "bg": [
+    230,
+    70,
+    160
+   ],
+   "angle": 3
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "stickers": [
+  {
+   "seg": 1,
+   "start": "1:eighty",
+   "lines": [
+    "~80 KM/H",
+    "underwater, in a blink"
+   ],
+   "bg": [
+    255,
+    140,
+    30
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 2,
+   "start": "2:boils",
+   "end": "2:flash",
+   "lines": [
+    "WATER BOILS",
+    "from pure speed"
+   ],
+   "bg": [
+    40,
+    140,
+    230
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 2,
+   "start": "2:flash",
+   "lines": [
+    "FLASH OF LIGHT",
+    "and heat, underwater"
+   ],
+   "bg": [
+    230,
+    70,
+    160
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 3,
+   "start": "3:crack",
+   "end": "3:thumb",
+   "lines": [
+    "CRACKS GLASS",
+    "aquarium glass, anyway"
+   ],
+   "bg": [
+    230,
+    60,
+    50
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 3,
+   "start": "3:thumb",
+   "lines": [
+    "THUMB SPLITTERS",
+    "what divers call them"
+   ],
+   "bg": [
+    120,
+    70,
+    220
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 4,
+   "start": "4:crabs",
+   "lines": [
+    "CRAB CRACKER",
+    "dinner, served"
+   ],
+   "bg": [
+    40,
+    190,
+    120
+   ],
+   "angle": 3
+  }
+ ]
+}

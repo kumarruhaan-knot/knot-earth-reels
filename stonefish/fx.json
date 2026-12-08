@@ -1,0 +1,90 @@
+{
+ "stickers": [
+  {
+   "seg": 1,
+   "start": "1:venomous",
+   "end": "1:looks",
+   "lines": [
+    "#1 MOST VENOMOUS",
+    "fish in the world"
+   ],
+   "bg": [
+    230,
+    60,
+    50
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 1,
+   "start": "1:rock",
+   "lines": [
+    "SPOT THE FISH",
+    "it's hiding in plain sight"
+   ],
+   "bg": [
+    120,
+    100,
+    80
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 2,
+   "start": "2:thirteen",
+   "lines": [
+    "13 SPINES",
+    "each one loaded with venom"
+   ],
+   "bg": [
+    255,
+    140,
+    30
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 3,
+   "start": "3:worst",
+   "lines": [
+    "WORST PAIN",
+    "people have ever felt"
+   ],
+   "bg": [
+    200,
+    40,
+    90
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 4,
+   "start": "4:hot",
+   "end": "4:shuffle",
+   "lines": [
+    "HOT WATER",
+    "breaks down the venom"
+   ],
+   "bg": [
+    40,
+    140,
+    230
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 4,
+   "start": "4:shuffle",
+   "lines": [
+    "SHUFFLE",
+    "your feet in the shallows"
+   ],
+   "bg": [
+    40,
+    190,
+    120
+   ],
+   "angle": 3
+  }
+ ]
+}
