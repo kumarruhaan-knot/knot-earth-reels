@@ -1,0 +1,90 @@
+{
+ "stickers": [
+  {
+   "seg": 1,
+   "start": "1:golf",
+   "lines": [
+    "GOLF BALL SIZE",
+    "tiny but deadly"
+   ],
+   "bg": [
+    230,
+    160,
+    30
+   ],
+   "angle": -3,
+   "end": "1:flash"
+  },
+  {
+   "seg": 1,
+   "start": "1:flash",
+   "lines": [
+    "WARNING LIGHTS",
+    "blue rings = back off"
+   ],
+   "bg": [
+    40,
+    90,
+    230
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 2,
+   "start": "2:kill",
+   "lines": [
+    "26 ADULTS",
+    "worth of venom"
+   ],
+   "bg": [
+    230,
+    60,
+    50
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 3,
+   "start": "3:awake",
+   "lines": [
+    "STILL AWAKE",
+    "but can't move"
+   ],
+   "bg": [
+    120,
+    40,
+    160
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 4,
+   "start": "4:antivenom",
+   "lines": [
+    "NO ANTIVENOM",
+    "only rescue breathing"
+   ],
+   "bg": [
+    200,
+    40,
+    90
+   ],
+   "angle": -3,
+   "end": "4:breathing"
+  },
+  {
+   "seg": 4,
+   "start": "4:survive",
+   "lines": [
+    "YOU SURVIVE",
+    "if someone keeps you breathing"
+   ],
+   "bg": [
+    40,
+    190,
+    120
+   ],
+   "angle": 3
+  }
+ ]
+}

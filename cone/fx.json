@@ -1,0 +1,60 @@
+{
+ "stickers": [
+  {
+   "seg": 1,
+   "start": "1:hunter",
+   "lines": [
+    "HUNTER INSIDE",
+    "not just a pretty shell"
+   ],
+   "bg": [
+    200,
+    120,
+    40
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 2,
+   "start": "2:harpoon",
+   "lines": [
+    "VENOM HARPOON",
+    "fired from its mouth"
+   ],
+   "bg": [
+    200,
+    40,
+    90
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 3,
+   "start": "3:cigarette",
+   "lines": [
+    "\"CIGARETTE SNAIL\"",
+    "the geographic cone"
+   ],
+   "bg": [
+    230,
+    60,
+    50
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 4,
+   "start": "4:painkiller",
+   "lines": [
+    "PAINKILLER",
+    "made from its venom"
+   ],
+   "bg": [
+    40,
+    190,
+    120
+   ],
+   "angle": 3
+  }
+ ]
+}

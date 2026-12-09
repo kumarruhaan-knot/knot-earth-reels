@@ -1,0 +1,74 @@
+{
+ "stickers": [
+  {
+   "seg": 0,
+   "start": "0:poop",
+   "lines": [
+    "FISH POOP?!",
+    "wait for it"
+   ],
+   "bg": [
+    140,
+    90,
+    60
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 1,
+   "start": "1:parrotfish",
+   "lines": [
+    "PARROTFISH",
+    "has a beak like a parrot"
+   ],
+   "bg": [
+    34,
+    170,
+    150
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 2,
+   "start": "2:sand",
+   "lines": [
+    "WHITE SAND",
+    "100% parrotfish made"
+   ],
+   "bg": [
+    230,
+    160,
+    30
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 3,
+   "start": "3:hundreds",
+   "lines": [
+    "HUNDREDS OF KILOS",
+    "of sand, every year"
+   ],
+   "bg": [
+    200,
+    40,
+    90
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 4,
+   "start": "4:snot",
+   "lines": [
+    "SNOT BUBBLE",
+    "a slimy sleeping bag"
+   ],
+   "bg": [
+    60,
+    80,
+    200
+   ],
+   "angle": -3
+  }
+ ]
+}

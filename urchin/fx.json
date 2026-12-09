@@ -1,0 +1,75 @@
+{
+ "stickers": [
+  {
+   "seg": 1,
+   "start": "1:snap",
+   "lines": [
+    "SNAP!",
+    "spines break off in you"
+   ],
+   "bg": [
+    120,
+    40,
+    160
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 2,
+   "start": "2:venom",
+   "lines": [
+    "+ VENOM",
+    "some species sting too"
+   ],
+   "bg": [
+    200,
+    40,
+    90
+   ],
+   "angle": 3
+  },
+  {
+   "seg": 3,
+   "start": "3:tattoos",
+   "lines": [
+    "SPINE TATTOOS",
+    "black dots under the skin"
+   ],
+   "bg": [
+    40,
+    40,
+    60
+   ],
+   "angle": -3
+  },
+  {
+   "seg": 4,
+   "start": "4:hot",
+   "lines": [
+    "HOT WATER",
+    "helps them work out"
+   ],
+   "bg": [
+    40,
+    140,
+    230
+   ],
+   "angle": 3,
+   "end": "4:plus"
+  },
+  {
+   "seg": 4,
+   "start": "4:algae",
+   "lines": [
+    "REEF CLEANERS",
+    "urchins eat algae"
+   ],
+   "bg": [
+    40,
+    190,
+    120
+   ],
+   "angle": -3
+  }
+ ]
+}

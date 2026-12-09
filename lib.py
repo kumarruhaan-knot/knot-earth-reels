@@ -381,3 +381,28 @@ def flash_at(o, f, f0, size, dur=6):
     d = f - f0
     s = size * (1 - d / dur) * min(1, d / 1.5 + 0.3) if 0 <= d < dur else 0.0
     o.scale = (s, s, s)
+
+# ---------------------------------------------------------------- batch 3 helpers
+def leg(skin="#c98b5e"):
+    """Lower leg + bare foot standing along +Z (toes toward -Y). Returns (root, foot)."""
+    sk = M(skin, 0.55)
+    shin = cyl((0, 0, 1.0), 0.13, 2.0, sk, verts=16)
+    foot = sph((0.0, -0.2, 0.05), (0.18, 0.34, 0.12), sk, 24, 12)
+    shorts = cyl((0, 0, 2.2), 0.2, 0.6, M("#1f2a44", 0.6), verts=16)
+    root = group([shin, foot, shorts], (0, 0, 0))
+    return root, foot
+
+def puffs(n=6):
+    return [sph((0, 0, 0), (0.0,) * 3, M("#e9d4a2", 0.9, alpha=0.6), 10, 6) for _ in range(n)]
+def puffs_at(ps, f, x, y, on=True):
+    for i, p in enumerate(ps):
+        ph = (f * 0.15 + i / len(ps)) % 1
+        s = 0.25 * math.sin(ph * math.pi) if on else 0
+        p.scale = (s,) * 3; p.location = (x + 0.3 * (i % 2 - 0.5), y + 0.2 * ph, sand_h(x, y) + 0.1 + ph * 0.3)
+
+def pill(col1="#ff4f8b", col2="#ffffff"):
+    a = cyl((0, 0, 0.25), 0.25, 0.5, M(col1, 0.2, coat=0.6), verts=24)
+    b = cyl((0, 0, -0.25), 0.25, 0.5, M(col2, 0.2, coat=0.6), verts=24)
+    c1 = sph((0, 0, 0.5), (0.25,) * 3, M(col1, 0.2, coat=0.6), 24, 12)
+    c2 = sph((0, 0, -0.5), (0.25,) * 3, M(col2, 0.2, coat=0.6), 24, 12)
+    return group([a, b, c1, c2], (0, 0, 0))
