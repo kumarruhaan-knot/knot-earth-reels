@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:camouflage", "lines": ["SPOT THE FISH", "perfect camouflage"], "bg": [120, 100, 80], "angle": -3},
+ {"seg": 2, "start": "2:spines", "lines": ["HEAD SPINES", "a painful cut"], "bg": [230, 60, 50], "angle": 3},
+ {"seg": 3, "start": "3:lacy", "lines": ["LACY EYE FLAPS", "hide its pupils"], "bg": [200, 150, 40], "angle": -3},
+ {"seg": 4, "start": "4:snaps", "lines": ["SNAP!", "after hours of waiting"], "bg": [40, 150, 220], "angle": 3}
+],
+ "booms": [{"seg": 4, "at": "4:snaps"}]}

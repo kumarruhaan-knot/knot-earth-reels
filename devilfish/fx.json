@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:walks", "lines": ["IT WALKS!", "on finger-like fins"], "bg": [120, 100, 80], "angle": -3},
+ {"seg": 2, "start": "2:venomous", "lines": ["VENOM SPINES", "straight into your foot"], "bg": [230, 60, 50], "angle": 3},
+ {"seg": 3, "start": "3:flashes", "lines": ["SECRET WINGS", "a built-in warning sign"], "bg": [245, 130, 20], "angle": -3},
+ {"seg": 4, "start": "4:hot", "lines": ["HOT WATER", "+ water shoes"], "bg": [40, 190, 120], "angle": 3}
+],
+ "booms": [{"seg": 2, "at": "2:venomous"}, {"seg": 3, "at": "3:flashes"}]}

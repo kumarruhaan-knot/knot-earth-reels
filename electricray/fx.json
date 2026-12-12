@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:hidden", "lines": ["SPOT THE RAY", "flat + hidden"], "bg": [120, 100, 80], "angle": -3},
+ {"seg": 2, "start": "2:jolt", "lines": ["ZAP!", "a jolt of electricity"], "bg": [235, 170, 20], "angle": 3},
+ {"seg": 3, "start": "3:batteries", "lines": ["LIVING BATTERY", "2 electric organs"], "bg": [230, 60, 50], "angle": -3},
+ {"seg": 4, "start": "4:shuffle", "lines": ["SHUFFLE YOUR FEET", "it just swims away"], "bg": [40, 190, 120], "angle": 3}
+],
+ "booms": [{"seg": 2, "at": "2:jolt"}, {"seg": 3, "at": "3:stun"}]}

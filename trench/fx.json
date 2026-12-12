@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:eleven", "lines": ["11 KM DEEP", "deeper than Everest is tall"], "bg": [40, 110, 200], "angle": -3},
+ {"seg": 2, "start": "2:black", "lines": ["PITCH BLACK", "+ near freezing"], "bg": [30, 30, 60], "angle": 3},
+ {"seg": 3, "start": "3:thousand", "lines": ["1,000x PRESSURE", "an elephant on your thumb"], "bg": [230, 60, 50], "angle": -3},
+ {"seg": 4, "start": "4:snailfish", "lines": ["SNAILFISH", "soft jelly bodies"], "bg": [230, 110, 160], "angle": 3}
+],
+ "booms": [{"seg": 3, "at": "3:elephant"}]}

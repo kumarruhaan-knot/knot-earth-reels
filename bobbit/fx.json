@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:three", "lines": ["UP TO 3 METRES", "hiding under the sand"], "bg": [120, 70, 150], "angle": -3},
+ {"seg": 2, "start": "2:snap", "lines": ["SNAP!", "faster than you can blink"], "bg": [230, 60, 50], "angle": 3},
+ {"seg": 3, "start": "3:trap", "lines": ["LIVING TRAP", "5 sensing antennae"], "bg": [40, 150, 220], "angle": -3},
+ {"seg": 4, "start": "4:night", "lines": ["NIGHT HUNTER", "fish > feet"], "bg": [40, 190, 120], "angle": 3}
+],
+ "booms": [{"seg": 2, "at": "2:snap"}]}
