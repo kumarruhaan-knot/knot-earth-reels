@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:eyes", "lines": ["SPOT THE FISH", "eyes + mouth only"], "bg": [120, 100, 80], "angle": -3},
+ {"seg": 2, "start": "2:venomous", "lines": ["VENOM SPINES", "right behind its head"], "bg": [230, 60, 50], "angle": 3},
+ {"seg": 3, "start": "3:shock", "lines": ["ZAP!", "an electric fish"], "bg": [235, 170, 20], "angle": -3},
+ {"seg": 4, "start": "4:gulp", "lines": ["GULP", "in a split second"], "bg": [40, 150, 220], "angle": 3}
+],
+ "booms": [{"seg": 3, "at": "3:shock"}, {"seg": 3, "at": "3:zaps"}]}

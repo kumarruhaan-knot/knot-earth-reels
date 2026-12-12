@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:sand", "lines": ["SPOT THE FISH", "only the eyes show"], "bg": [120, 100, 80], "angle": -3},
+ {"seg": 2, "start": "2:venom", "lines": ["VENOM SPINES", "straight into your foot"], "bg": [230, 60, 50], "angle": 3},
+ {"seg": 3, "start": "3:swell", "lines": ["SWELLS FOR DAYS", "ouch"], "bg": [200, 40, 90], "angle": -3},
+ {"seg": 4, "start": "4:shoes", "lines": ["WATER SHOES", "easy fix"], "bg": [40, 190, 120], "angle": 3}
+],
+ "booms": [{"seg": 2, "at": "2:venom"}]}

@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:see", "lines": ["ALMOST INVISIBLE", "can you spot it?"], "bg": [40, 150, 220], "angle": -3},
+ {"seg": 2, "start": "2:three", "lines": ["3 METRES", "of stinging tentacles"], "bg": [230, 60, 50], "angle": 3},
+ {"seg": 3, "start": "3:heart", "lines": ["IT HITS YOUR HEART", "one of the deadliest"], "bg": [200, 40, 90], "angle": -3},
+ {"seg": 4, "start": "4:vinegar", "lines": ["VINEGAR", "not pee!"], "bg": [40, 190, 120], "angle": 3}
+],
+ "booms": [{"seg": 0, "at": "0:touched"}]}

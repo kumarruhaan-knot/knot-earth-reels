@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:guard", "lines": ["NEST GUARD", "do not enter"], "bg": [230, 150, 20], "angle": -3},
+ {"seg": 2, "start": "2:bites", "lines": ["CHOMP", "crushes coral + shells"], "bg": [230, 60, 50], "angle": 3},
+ {"seg": 3, "start": "3:cone", "lines": ["UPSIDE DOWN CONE", "up = still inside"], "bg": [200, 40, 90], "angle": -3},
+ {"seg": 4, "start": "4:sideways", "lines": ["SWIM SIDEWAYS", "and you're safe"], "bg": [40, 190, 120], "angle": 3}
+],
+ "booms": [{"seg": 2, "at": "2:crush"}]}

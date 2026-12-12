@@ -1,0 +1,7 @@
+{"stickers": [
+ {"seg": 1, "start": "1:bus", "lines": ["AS LONG AS A BUS", "biggest fish alive"], "bg": [230, 150, 20], "angle": -3},
+ {"seg": 2, "start": "2:twist", "lines": ["PLOT TWIST", "its throat is tiny"], "bg": [200, 40, 90], "angle": 3},
+ {"seg": 3, "start": "3:spit", "lines": ["PTOOEY", "you're not on the menu"], "bg": [40, 150, 220], "angle": -3},
+ {"seg": 4, "start": "4:fingerprint", "lines": ["SPOT FINGERPRINT", "every shark is unique"], "bg": [40, 190, 120], "angle": 3}
+],
+ "booms": [{"seg": 3, "at": "3:spit"}]}
